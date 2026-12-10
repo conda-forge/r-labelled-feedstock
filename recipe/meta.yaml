@@ -3,7 +3,7 @@
 
 package:
   name: r-labelled
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 1263eef0f65ee0ee32d92085c7c7cdfb81f696fce54aaa7598f606ea172cb00a
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
